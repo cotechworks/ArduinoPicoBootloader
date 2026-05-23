@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Installer / build folders
+build/
+dist/
+*.spec
+
+# PyInstaller
+#  Usually these files are written to the root of the project and should be ignored
+*.manifest
+*.exe
+
+# Unit test / coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+
+# Secrets (if any)
+.env
+
+# Others
+README.md
