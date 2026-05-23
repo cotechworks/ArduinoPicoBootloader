@@ -41,6 +41,3 @@ Thumbs.db
 
 # Secrets (if any)
 .env
-
-# Others
-README.md
